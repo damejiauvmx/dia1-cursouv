@@ -1,0 +1,11 @@
+node_modules/
+
+vin/
+
+obj/
+
+#Cualquier archivo que termine con .log
+*.log
+
+#Archivos .tmp en cualquier carpeta
+**/*.tmp
