@@ -8,3 +8,6 @@ Repositorio didáctico del curso **Control de versiones profesional con Git**.
 ### Autor 
 
 Daisy Abril
+
+#### Fecha y ubicación
+Xalapa, Ver. a 22 de junio de 2026
